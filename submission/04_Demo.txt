@@ -1,4 +1,8 @@
-URL: https://
+URL: https://aitali24b031586.free.nf
 Commit: v1.0
-Test credentials: see submission form / not required
+Test credentials: not required (the site has no login)
 Known limitations:
+- The contact form opens the visitor's mail app (mailto); the free InfinityFree plan has no server-side e-mail.
+- Without JavaScript only the English version is shown.
+- On the first visit InfinityFree shows its own anti-bot check (aes.js), sets a cookie and adds &i=1 to the URL.
+- Tested in Chromium-based browsers only; not on a real phone (375 px device emulation instead) and not by another person.

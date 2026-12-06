@@ -1,2 +1,2 @@
-Repository: https://github.com/
-Vibe platform project: https://
+Repository: https://github.com/Aitali021/tsis01-24B031586
+Vibe platform project: none – Claude Code was used in a local desktop session; it has no shareable project link. The exact prompts and responses are in ai/exchange-01.md .. ai/exchange-06.md.

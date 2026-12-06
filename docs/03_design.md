@@ -56,7 +56,7 @@ See the sequence diagram [diagrams/sequence-language.mmd](diagrams/sequence-lang
 
 ## Storage
 
-- Only `localStorage["lang"]` (two letters) and `localStorage["theme"]` (`dark` / `light`). No cookies, no analytics, no database.
+- Only `localStorage["lang"]` (two letters) and `localStorage["theme"]` (`dark` / `light`). No cookies, no analytics, no database in my code. InfinityFree adds its own anti-bot cookie on the first visit (found after deployment, D-09); the privacy statement says so.
 - The contact form does not store anything: after validation it builds a `mailto:` link and the visitor's
   own mail program sends the message.
 - Source of truth: the GitHub repository (backup); deployment copy: InfinityFree `htdocs`.

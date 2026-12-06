@@ -2,7 +2,7 @@
   "student_id": "24B031586",
   "full_name": "Abdurazzakov Aitali",
   "group": "Tue, 16 - 19",
-  "site_url": "https://",
+  "site_url": "https://aitali24b031586.free.nf",
   "repo_url": "https://github.com/Aitali021/tsis01-24B031586",
   "release_tag": "v1.0",
   "vibe_platform": "Claude",
@@ -17,6 +17,7 @@
     "Contact form opens the visitor's mail app (mailto); no server-side sending on InfinityFree free plan",
     "Without JavaScript only the English version is shown",
     "Tested in Chromium-based browsers only (Chrome, built-in Chromium); Safari/Firefox not tested",
-    "Free hosting may be slow or temporarily unavailable and can add its own scripts"
+    "Free hosting may be slow or temporarily unavailable; it adds its own anti-bot script and cookie on the first visit",
+    "Not tested on a real phone or by another person; mobile checked with 375 px device emulation"
   ]
 }

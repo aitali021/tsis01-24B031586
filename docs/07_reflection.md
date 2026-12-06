@@ -10,20 +10,20 @@ In the second iteration I asked for a completely different visual style, inspire
 
 ## What I verified
 
-- Every acceptance criterion has at least one executed test (16 tests in tests.csv), run in a real browser with JavaScript: `<html lang>`, title and headings in kk, ru and en; no horizontal scroll at 320, 375, 768, 1280 and 1920 px; menu and focus behaviour; form errors in the current language; remembered language; blocked storage.
+- Every acceptance criterion has at least one executed test (26 tests in tests.csv, 8 of them on the deployed site), run in a real browser with JavaScript: `<html lang>`, title and headings in kk, ru and en; no horizontal scroll at 320, 375, 768, 1280 and 1920 px; menu and focus behaviour; form errors in the current language; remembered language; blocked storage.
 - An automated script checks the checker markers, translation completeness, missing files, insecure URLs, placeholders and secrets. It caught the placeholder e-mail, which is exactly what it was built for.
 - Colour contrast was calculated, not guessed, for both themes.
 - I checked each review finding against the code. I rejected two: the reviewer thought my KBTU start year was wrong and that TypeScript was invented, but my student ID and the GitHub API prove both.
-- The deployed site was tested over HTTPS in all three languages on desktop and on a phone, and by another person.
+- The deployed site was tested over HTTPS in all three languages at desktop size and at 375 px with device emulation. It was not tested on a real phone or by another person; I report that as a gap, not as done.
 
 ## Remaining limitations
 
 - The contact form relies on the visitor's mail app (InfinityFree's free plan has no server-side mail), so the e-mail address is visible.
 - Without JavaScript only the English version is shown, and search engines will mainly index English.
 - Browser testing was done in Chromium-based browsers; Safari and Firefox were not tested on my machine.
-- The free hosting may be slow or temporarily unavailable, and its free-plan pages can add their own scripts.
+- The free hosting may be slow or temporarily unavailable, and it adds its own anti-bot script on the first visit.
 - The Kazakh texts were reviewed by me, but not by a professional editor.
 
 ## Next improvement
 
-I would add a projects page with short case studies and screenshots of my web-dev work, a real photo once I decide what I am comfortable publishing, and separate pre-rendered pages per language (for example `/kk/`, `/ru/`, `/en/`) so that every language is indexable and works without JavaScript. I would also add automated browser tests (Playwright) to run the language and layout checks on every commit.
+First, I would ask a classmate to use the live site on their own phone and note what confuses them. I would add a projects page with short case studies and screenshots of my web-dev work, a real photo once I decide what I am comfortable publishing, and separate pre-rendered pages per language (for example `/kk/`, `/ru/`, `/en/`) so that every language is indexable and works without JavaScript. I would also add automated browser tests (Playwright) to run the language and layout checks on every commit.

@@ -65,7 +65,7 @@ window.TEXTS = {
     "form.ok": "Пошта бағдарламаңыз ашылды. Хабарламаны сол жерден жіберіңіз.",
     "form.alt": "Пошта бағдарламасы жоқ па? Мына мекенжайға жазыңыз:",
     "form.fail": "Формада қателер бар. Белгіленген өрістерді түзетіңіз.",
-    "privacy.text": "Бұл сайт cookie файлдарын, аналитиканы немесе дерекқорды пайдаланбайды. Тек таңдаған тіліңіз өз браузеріңізде сақталады. Байланыс формасы серверге ештеңе жібермейді: ол сіз жазған хабарламамен пошта бағдарламаңызды ашады. Хат жіберсеңіз, менің поштам мен сіздің поштаңыз бір-бірімізге көрінеді. Мен телефон нөмірімді, мекенжайымды, бағаларымды және құжаттарымды жарияламаймын.",
+    "privacy.text": "Менің кодым cookie файлдарын, аналитиканы немесе дерекқорды пайдаланбайды. Таңдаған тіліңіз бен түс тақырыбы ғана өз браузеріңізде сақталады. Тегін хостинг (InfinityFree) боттардан қорғау үшін бір техникалық cookie орнатады. Байланыс формасы серверге ештеңе жібермейді: ол сіз жазған хабарламамен пошта бағдарламаңызды ашады. Хат жіберсеңіз, менің поштам мен сіздің поштаңыз бір-бірімізге көрінеді. Мен телефон нөмірімді, мекенжайымды, бағаларымды және құжаттарымды жарияламаймын.",
     "foot.copy": "© 2026 Айтали Абдураззаков.",
     "foot.ai": "AI көмегімен жасалып, өзім тексердім."
   },
@@ -134,7 +134,7 @@ window.TEXTS = {
     "form.ok": "Открылась ваша почтовая программа. Отправьте сообщение из неё.",
     "form.alt": "Нет почтовой программы? Напишите на адрес:",
     "form.fail": "В форме есть ошибки. Исправьте отмеченные поля.",
-    "privacy.text": "Этот сайт не использует cookie, аналитику или базу данных. В вашем браузере сохраняется только выбранный язык. Форма обратной связи ничего не отправляет на сервер: она открывает вашу почтовую программу с написанным сообщением. Если вы напишете письмо, наши адреса электронной почты станут видны друг другу. Я не публикую свой номер телефона, адрес, оценки и документы.",
+    "privacy.text": "Мой код не использует cookie, аналитику или базу данных. В вашем браузере сохраняются только выбранный язык и цветовая тема. Бесплатный хостинг (InfinityFree) ставит один технический cookie для защиты от ботов. Форма обратной связи ничего не отправляет на сервер: она открывает вашу почтовую программу с написанным сообщением. Если вы напишете письмо, наши адреса электронной почты станут видны друг другу. Я не публикую свой номер телефона, адрес, оценки и документы.",
     "foot.copy": "© 2026 Айтали Абдураззаков.",
     "foot.ai": "Сделано с помощью ИИ и проверено мной."
   },
@@ -203,7 +203,7 @@ window.TEXTS = {
     "form.ok": "Your mail app has opened. Send the message from there.",
     "form.alt": "No mail app? Write to:",
     "form.fail": "The form has errors. Please fix the marked fields.",
-    "privacy.text": "This site does not use cookies, analytics or a database. Only your language choice is saved in your own browser. The contact form sends nothing to a server: it opens your mail app with the message you wrote. If you send an e-mail, our e-mail addresses become visible to each other. I do not publish my phone number, address, grades or documents.",
+    "privacy.text": "My code does not use cookies, analytics or a database. Only your language and colour theme choices are saved in your own browser. The free hosting (InfinityFree) sets one technical cookie to protect against bots. The contact form sends nothing to a server: it opens your mail app with the message you wrote. If you send an e-mail, our e-mail addresses become visible to each other. I do not publish my phone number, address, grades or documents.",
     "foot.copy": "© 2026 Aitali Abdurazzakov.",
     "foot.ai": "Built with AI assistance and reviewed by me."
   }

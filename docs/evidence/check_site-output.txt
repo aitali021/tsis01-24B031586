@@ -23,6 +23,6 @@ PASS  ru has no untranslated (identical to en) strings
 PASS  every data-i18n key is defined
 PASS  no placeholder text left
 PASS  no secrets (password/token/api key) in src
-PASS  total page weight < 150 KB  — 48.1 KB
+PASS  total page weight < 150 KB  — 48.6 KB
 
 All checks passed

@@ -1,6 +1,6 @@
 # Testing, security and quality
 
-All executed tests with actual results are in [tests.csv](tests.csv) (T-01..T-16 local, deployed-site checks in 06_deployment.md).
+All executed tests with actual results are in [tests.csv](tests.csv) (T-01..T-18 local, T-19..T-26 on the deployed site, summarised in 06_deployment.md).
 The test plan was drafted with an AI agent ([exchange-03](../ai/exchange-03.md)) and executed by me in the browser.
 
 ## Requirements traceability
@@ -39,13 +39,13 @@ WCAG 2.1 contrast (computed with the relative-luminance formula):
 
 ## Manual user testing
 
-See section "Manual test with another person" in [06_deployment.md](06_deployment.md) – done on the deployed site.
+Not done: no other person tested the site before submission (see 06_deployment.md). This is a known gap.
 
 ## Defects and corrections
 
 | ID | Found by | Defect | Correction | Commit |
 | --- | --- | --- | --- | --- |
-| D-01 | T-07, T-16 | Contact e-mail was a placeholder | Replaced with the real public address | see 06_deployment.md |
+| D-01 | T-07, T-16 | Contact e-mail was a placeholder | Replaced with the real public address | T-17, T-18 PASS |
 | D-02 | Agentic review R-01 | All sections invisible without JavaScript | Hide only under `.js` class | c42074b |
 | D-03 | Evidence screenshots / exchange-04 | Sections captured at low opacity in headless screenshots | Animation uses transform only, never opacity 0 | (testing commit) |
 | D-04 | Agentic review R-04 | Escape closed menu but focus was lost | `btn.focus()` on Escape | c42074b |
@@ -53,10 +53,11 @@ See section "Manual test with another person" in [06_deployment.md](06_deploymen
 | D-06 | Self-review before first commit | AI-invented claims in texts | Removed | 04dacad |
 | D-07 | Browser check after redesign | Brand name wrapped, crowded nav at 1280 px | `nowrap`, menu below 1140 px | eb6f641 |
 | D-08 | tools/check_site.mjs first run | Script failed on paths with spaces (`%20`) | `fileURLToPath` | c42074b |
+| D-09 | Deployed-site check (T-20) | Privacy text said "no cookies" and "only language is saved", but InfinityFree sets an anti-bot cookie and the theme is saved too | Privacy text corrected in kk/ru/en | deployment commit |
 
 ## HTTPS, input validation, secrets, authentication, failure handling, backup
 
-- **HTTPS:** `.htaccess` redirects HTTP → HTTPS (301) using the InfinityFree `X-Forwarded-Proto` pattern, plus HSTS. No `http://` asset (automated check). Verified on the live site (06_deployment.md).
+- **HTTPS:** `.htaccess` redirects HTTP → HTTPS (301) using the InfinityFree `X-Forwarded-Proto` pattern, plus HSTS. No `http://` asset (automated check). On the live site an `http://` address ended on `https://` and the CSP header was confirmed (T-21, T-22); the 301 itself was not observed because the browser upgraded the request first.
 - **Security headers:** CSP `default-src 'self'` (no inline scripts or styles, no third-party code), `X-Content-Type-Options`, `X-Frame-Options: DENY`, `Referrer-Policy`, `Permissions-Policy`; `Options -Indexes`.
 - **Input validation:** client-side only – name ≥ 2, e-mail regex, message ≥ 10 characters, `maxlength` on every field; values are only URL-encoded into a `mailto:` link, never inserted into the page as HTML (`textContent` only), so no XSS path. No server receives the data.
 - **Secrets:** none exist (no API, no database). Check script scans for passwords/tokens. Hosting and GitHub passwords are never in the repository or submission files.

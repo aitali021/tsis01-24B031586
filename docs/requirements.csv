@@ -1,1 +1,37 @@
 id,type,parent,text,priority,iteration
+FR-01,FR,,Visitor can switch between Kazakh Russian and English on every main page and the html lang attribute follows the choice,high,1
+FR-02,FR,,Home section shows the student's name role and a short introduction,high,1
+FR-03,FR,,Education section shows KBTU the SITE school year of study and the previous high school,high,1
+FR-04,FR,,Subjects section lists completed subjects with a short accurate description of each,high,1
+FR-05,FR,,Activities section shows hobbies achievements and extracurricular activities,medium,1
+FR-06,FR,,Projects section links to public GitHub repositories that are safe to publish,medium,1
+FR-07,FR,,Plans section describes future study and career plans,medium,1
+FR-08,FR,,Contact section offers professional links and a contact form with validation messages in all three languages,high,2
+FR-09,FR,,Privacy section explains what personal data is shown and that the form stores nothing on the server,high,1
+FR-10,FR,,The chosen language is remembered between visits and can be set by the ?lang= URL parameter,medium,2
+NFR-01,NFR,,Responsiveness: layout works from 320 px to 1920 px wide and a 375 px screen has no horizontal scrolling,high,1
+NFR-02,NFR,,Usability: every section is reachable in one click from the navigation on desktop and mobile,high,1
+NFR-03,NFR,,Accessibility: semantic landmarks skip link visible keyboard focus alt text on every image and WCAG AA colour contrast,high,2
+NFR-04,NFR,,Privacy: no phone number home address grades documents or private photos are published,high,1
+NFR-05,NFR,,Security: site served only over HTTPS with no http assets no secrets in the repository and no third-party scripts,high,2
+NFR-06,NFR,,Performance: no frameworks or web fonts; total page weight under 150 KB and first paint under 2 s on 4G,medium,2
+NFR-07,NFR,,Maintainability: all texts live in one translation file separate from HTML structure and CSS uses custom properties,medium,1
+US-01,US,FR-01,As a Kazakh-speaking visitor I want to read the whole site in Kazakh,high,1
+AC-01,AC,US-01,"Given any main page, When I press KZ, Then all visible text and the page title are in Kazakh and <html lang> is kk",high,1
+US-02,US,FR-01,As a Russian-speaking visitor I want to read the whole site in Russian,high,1
+AC-02,AC,US-02,"Given any main page, When I press RU, Then all visible text and the page title are in Russian and <html lang> is ru",high,1
+US-03,US,FR-01,As an English-speaking visitor I want to read the whole site in English,high,1
+AC-03,AC,US-03,"Given any main page, When I press EN, Then all visible text and the page title are in English and <html lang> is en",high,1
+US-04,US,FR-03,As a teacher I want to quickly find the student's university major and school,high,1
+AC-04,AC,US-04,"Given the home page, When I click Education in the navigation, Then I see KBTU SITE year of study and the previous school",high,1
+US-05,US,FR-04,As a recruiter I want to see what subjects and projects the student completed,medium,1
+AC-05,AC,US-05,"Given the home page, When I open Subjects and Projects, Then each subject has a description and each project link opens the GitHub repository over HTTPS",medium,1
+US-06,US,FR-08,As a visitor I want to send a message without seeing the student's private data,high,2
+AC-06,AC,US-06,"Given the contact form, When I submit it with an empty or invalid field, Then an error message in the current language is shown next to the field and nothing is sent",high,2
+AC-07,AC,US-06,"Given the contact form, When all fields are valid and I press Send, Then my mail app opens with the message prefilled and a confirmation is shown",high,2
+US-07,US,NFR-01,As a mobile visitor I want to use the site on my phone without zooming or scrolling sideways,high,1
+AC-08,AC,US-07,"Given a 375 px wide screen, When I open the site and the menu, Then there is no horizontal scrolling and every navigation link works",high,1
+US-08,US,FR-10,As a returning visitor I want the site to remember my language,medium,2
+AC-09,AC,US-08,"Given I chose RU before, When I reload the page, Then the site opens in Russian",medium,2
+US-09,US,FR-09,As a visitor I want to know how my data is handled,high,1
+AC-10,AC,US-09,"Given any language, When I open the Privacy section, Then a short privacy statement is shown in that language",high,1

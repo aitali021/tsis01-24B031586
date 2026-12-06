@@ -1,0 +1,15 @@
+sequenceDiagram
+  actor V as Visitor
+  participant B as Lang button (data-testid=lang-ru)
+  participant A as app.js
+  participant T as i18n.js (TEXTS)
+  participant S as localStorage
+  participant D as DOM
+  V->>B: click RU
+  B->>A: setLang("ru")
+  A->>T: TEXTS.ru
+  T-->>A: dictionary
+  A->>D: replace every [data-i18n] text, title, meta description
+  A->>D: document.documentElement.lang = "ru"
+  A->>S: save "lang" = "ru"
+  A->>D: aria-pressed=true on RU button, update ?lang=ru in URL

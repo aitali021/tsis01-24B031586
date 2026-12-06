@@ -1,0 +1,23 @@
+@startuml use-case
+left to right direction
+actor Visitor
+actor Teacher
+actor "Student (owner)" as Owner
+Teacher --|> Visitor
+rectangle "Personal website" {
+  usecase "Switch language\n(kk / ru / en)" as UC1
+  usecase "Read sections\n(education, subjects, ...)" as UC2
+  usecase "Open GitHub projects" as UC3
+  usecase "Send message via\ncontact form" as UC4
+  usecase "Validate form input" as UC5
+  usecase "Read privacy statement" as UC6
+  usecase "Deploy release\n(File Manager / FTP)" as UC7
+}
+Visitor --> UC1
+Visitor --> UC2
+Visitor --> UC3
+Visitor --> UC4
+Visitor --> UC6
+UC4 ..> UC5 : <<include>>
+Owner --> UC7
+@enduml

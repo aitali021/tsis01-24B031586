@@ -1,0 +1,22 @@
+@startuml component
+package "Browser" {
+  [index.html\n(semantic structure,\ndata-i18n keys)] as HTML
+  [css/style.css\n(custom properties,\nresponsive grid)] as CSS
+  [js/i18n.js\n(TEXTS: kk, ru, en)] as I18N
+  [js/app.js\n(LanguageSwitcher,\nMenu, ContactForm,\nReveal)] as APP
+  database "localStorage\n(lang)" as LS
+}
+package "InfinityFree (HTTPS)" {
+  [htdocs/\nindex.html, 404.html,\n.htaccess] as HOST
+}
+[Visitor's mail app] as MAIL
+[GitHub] as GH
+HOST --> HTML : serves
+HTML --> CSS
+HTML --> I18N
+HTML --> APP
+APP --> I18N : reads texts
+APP --> LS : save / load language
+APP --> MAIL : mailto: (valid form)
+HTML --> GH : project links (https)
+@enduml

@@ -23,7 +23,7 @@ Media and external items:
 | --- | --- | --- | --- |
 | Monogram "AA" logo | Plain CSS text, made for this site | Student | Own work |
 | Icons (GitHub, mail, arrow) | Inline SVG paths drawn for this site | Student | Own work |
-| Photographs | None used | – | – |
+| Photographs | None used. The student offered two Champions League trophy photos (Manchester City 2023, FC Barcelona 2015) and an Apple Music year screenshot; they were not used because they are press photos / album covers owned by others and show other people | – | – |
 | Certificates | None published | – | – |
 | Fonts | System font stack, nothing downloaded | – | – |
 
@@ -36,6 +36,8 @@ Media and external items:
 | Previous school name and graduation year | Public | Required content; no class or address |
 | Completed subjects | Public | Required content, no grades |
 | Hobbies | Public | Chosen by the student |
+| Favourite football clubs (Manchester City, FC Barcelona) | Public | Chosen by the student (added after launch) |
+| Apple Music 2026 summary: minutes, top artists, songs, albums | Public | Chosen by the student; shown as text, not as the screenshot |
 | GitHub username | Public | Professional link |
 | E-mail address | Public only through the contact form / mailto | Needed for contact; no phone given |
 | Student ID | Omitted from the site | Private identifier (appears only in the repository name, required by the course) |

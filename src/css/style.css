@@ -205,3 +205,24 @@ main.notfound { max-width: 720px; padding: 8rem var(--pad); }
   .brand__name { display: none; }
   .lang button { min-width: 36px; padding: 0 .45rem; }
 }
+
+/* Football clubs and music year (activities) */
+.clubs { display: grid; grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr)); gap: .8rem; margin-top: 1rem; }
+.list .clubs li { display: block; padding: 0; border: 0; }
+.list .replay li { display: list-item; padding: 0 0 0 .2rem; border: 0; }
+.list .clubs .club { position: relative; overflow: hidden; border-radius: 14px; background: var(--chip); padding: 1.6rem 1.1rem 1rem; }
+.club strong { display: block; font-size: 1rem; }
+.club__note { display: block; margin-top: .25rem; font-size: .8rem; color: var(--muted); }
+.club__stripe { position: absolute; inset: 0 0 auto 0; height: .55rem; }
+.club--city .club__stripe { background: #6cabdd; }
+.club--barca .club__stripe { background: linear-gradient(90deg, #a50044 0 50%, #004d98 50% 100%); }
+.replay { margin: 1rem 0 0; border-radius: 16px; padding: 1.3rem 1.2rem; color: #f2f2f0;
+  background: radial-gradient(120% 80% at 0% 0%, #c0392b 0%, transparent 55%), radial-gradient(90% 70% at 100% 0%, #f5b700 0%, transparent 60%), #0b0b0b; }
+.replay__head { display: flex; justify-content: space-between; font-weight: 600; }
+.replay__year { font-variant-numeric: tabular-nums; }
+.list .replay__total { margin: .8rem 0 1.1rem; color: #d6d6d2; }
+.replay__total strong { font-size: 2rem; color: #fff; margin-right: .3rem; }
+.replay__cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(10rem, 1fr)); gap: 1rem; }
+.replay h4 { margin: 0 0 .5rem; font-size: .8rem; text-transform: uppercase; letter-spacing: .06em; color: #f5d36b; }
+.replay ol { margin: 0; padding-left: 1.2rem; list-style: decimal; display: grid; gap: .35rem; font-size: .88rem; }
+.replay small { display: block; color: #b9b9b4; font-size: .76rem; }

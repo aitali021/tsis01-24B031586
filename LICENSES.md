@@ -7,7 +7,8 @@
 | Icons (GitHub mark path, theme icon, arrow) | GitHub mark path simplified by hand; others drawn for this site | GitHub mark: GitHub, Inc. (used only as a link to github.com, per GitHub logo guidelines); others: student | GitHub Logos and Usage terms; own work |
 | Project panel artwork | CSS gradients, no image files | Aitali Abdurazzakov | Own work |
 | Fonts | System font stack (no files downloaded or bundled) | OS vendors | Installed on visitor's device |
-| Photos | None | – | – |
+| Figma screenshot `src/img/figma-works.webp` | Cropped screenshot of my own Figma files | Aitali Abdurazzakov | Own work |
+| Photos | None (offered press photos and album covers were not used: owned by others) | – | – |
 | Folder structure and file templates | Course template `tsis01-template` | Course teacher (KBTU Software Engineering) | Provided for the assignment |
 | Visual inspiration | https://nickclement.com (dark layout with label/content rows) | Nick Clement | Inspiration only – no code, text, images or fonts copied |
 | Automated check script `tools/check_site.mjs` | Written for this project | Aitali Abdurazzakov | Own work, Node.js standard library only |

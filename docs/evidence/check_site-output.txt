@@ -13,9 +13,9 @@ PASS  data-section=projects
 PASS  data-section=plans
 PASS  data-section=contact
 PASS  data-section=privacy
-PASS  every <img> has alt  — 0 images
+PASS  every <img> has alt  — 1 images
 PASS  no insecure http:// assets or links
-PASS  all local files referenced by index.html exist  — 4 files
+PASS  all local files referenced by index.html exist  — 5 files
 PASS  kk has every key of en
 PASS  kk has no untranslated (identical to en) strings
 PASS  ru has every key of en
@@ -23,6 +23,6 @@ PASS  ru has no untranslated (identical to en) strings
 PASS  every data-i18n key is defined
 PASS  no placeholder text left
 PASS  no secrets (password/token/api key) in src
-PASS  total page weight < 150 KB  — 53.0 KB
+PASS  total page weight < 150 KB  — 70.9 KB
 
 All checks passed

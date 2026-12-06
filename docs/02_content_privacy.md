@@ -23,6 +23,7 @@ Media and external items:
 | --- | --- | --- | --- |
 | Monogram "AA" logo | Plain CSS text, made for this site | Student | Own work |
 | Icons (GitHub, mail, arrow) | Inline SVG paths drawn for this site | Student | Own work |
+| Figma screenshot (`img/figma-works.webp`) | Cropped screenshot of the student's own Figma files; files with photos of people and the account sidebar were cut out | Student | Own work |
 | Photographs | None used. The student offered two Champions League trophy photos (Manchester City 2023, FC Barcelona 2015) and an Apple Music year screenshot; they were not used because they are press photos / album covers owned by others and show other people | – | – |
 | Certificates | None published | – | – |
 | Fonts | System font stack, nothing downloaded | – | – |

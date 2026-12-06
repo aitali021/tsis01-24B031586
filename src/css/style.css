@@ -226,3 +226,6 @@ main.notfound { max-width: 720px; padding: 8rem var(--pad); }
 .replay h4 { margin: 0 0 .5rem; font-size: .8rem; text-transform: uppercase; letter-spacing: .06em; color: #f5d36b; }
 .replay ol { margin: 0; padding-left: 1.2rem; list-style: decimal; display: grid; gap: .35rem; font-size: .88rem; }
 .replay small { display: block; color: #b9b9b4; font-size: .76rem; }
+.shot { margin: 1rem 0 0; }
+.shot img { display: block; width: 100%; height: auto; border-radius: 14px; border: 1px solid var(--line); }
+.list .shot figcaption { margin-top: .5rem; font-size: .8rem; color: var(--muted); }

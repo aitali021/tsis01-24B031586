@@ -49,7 +49,7 @@ check("every data-i18n key is defined", undef.length === 0, undef.join(", "));
 check("no placeholder text left", !/lorem ipsum|TODO|CONTACT_EMAIL_HERE/i.test(html + readFileSync(join(SRC, "js/app.js"), "utf8")));
 check("no secrets (password/token/api key) in src", !/(password|api[_-]?key|secret|token)\s*[:=]/i.test(files.map((f) => readFileSync(join(SRC, f), "utf8")).join("\n")));
 
-const kb = files.reduce((s, f) => s + readFileSync(join(SRC, f)).length, 0) / 1024;
+const kb = (files.reduce((s, f) => s + readFileSync(join(SRC, f)).length, 0) + local.reduce((s, p) => s + (existsSync(join(SRC, p)) && !files.includes(p) ? readFileSync(join(SRC, p)).length : 0), 0)) / 1024; // text files + images/icons referenced by index.html
 check("total page weight < 150 KB", kb < 150, `${kb.toFixed(1)} KB`);
 
 console.log(failed ? `\n${failed} check(s) failed` : "\nAll checks passed");

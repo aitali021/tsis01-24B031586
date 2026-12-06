@@ -1,11 +1,11 @@
 {
-  "student_id": "",
-  "full_name": "",
-  "group": "",
+  "student_id": "24B031586",
+  "full_name": "Abdurazzakov Aitali",
+  "group": "Tue, 16 - 19",
   "site_url": "https://",
-  "repo_url": "https://github.com/",
+  "repo_url": "https://github.com/Aitali021/tsis01-24B031586",
   "release_tag": "v1.0",
-  "vibe_platform": "",
+  "vibe_platform": "Claude",
   "vibe_project_url": "",
   "languages": [
     "kk",
@@ -13,5 +13,10 @@
     "en"
   ],
   "has_auth": false,
-  "known_limitations": []
+  "known_limitations": [
+    "Contact form opens the visitor's mail app (mailto); no server-side sending on InfinityFree free plan",
+    "Without JavaScript only the English version is shown",
+    "Tested in Chromium-based browsers only (Chrome, built-in Chromium); Safari/Firefox not tested",
+    "Free hosting may be slow or temporarily unavailable and can add its own scripts"
+  ]
 }

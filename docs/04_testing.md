@@ -1,6 +1,6 @@
 # Testing, security and quality
 
-All executed tests with actual results are in [tests.csv](tests.csv) (T-01..T-18 local, T-19..T-26 on the deployed site, summarised in 06_deployment.md).
+All executed tests with actual results are in [tests.csv](tests.csv) (T-01..T-18 local, T-19..T-27 on the deployed site, summarised in 06_deployment.md).
 The test plan was drafted with an AI agent ([exchange-03](../ai/exchange-03.md)) and executed by me in the browser.
 
 ## Requirements traceability
@@ -53,7 +53,7 @@ Not done: no other person tested the site before submission (see 06_deployment.m
 | D-06 | Self-review before first commit | AI-invented claims in texts | Removed | 04dacad |
 | D-07 | Browser check after redesign | Brand name wrapped, crowded nav at 1280 px | `nowrap`, menu below 1140 px | eb6f641 |
 | D-08 | tools/check_site.mjs first run | Script failed on paths with spaces (`%20`) | `fileURLToPath` | c42074b |
-| D-09 | Deployed-site check (T-20) | Privacy text said "no cookies" and "only language is saved", but InfinityFree sets an anti-bot cookie and the theme is saved too | Privacy text corrected in kk/ru/en | deployment commit |
+| D-09 | Deployed-site check (T-20) | Privacy text said "no cookies" and "only language is saved", but InfinityFree sets an anti-bot cookie and the theme is saved too | Privacy text corrected in kk/ru/en; retest T-27 PASS | ac0d6db |
 
 ## HTTPS, input validation, secrets, authentication, failure handling, backup
 

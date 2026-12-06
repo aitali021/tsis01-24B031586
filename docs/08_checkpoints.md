@@ -26,3 +26,10 @@ Change after the checkpoint: review fixes R-01..R-07 applied; reveal animation m
 ## 05 Launch
 
 Reviewed: public HTTPS URL, final evidence, reflection and demonstration (docs/06_deployment.md, docs/07_reflection.md).
+
+## After launch (student requests, 2026-12-06)
+
+Not a course checkpoint. After seeing the live site the student asked for: football history with two club photos,
+the Apple Music year, a screenshot of their Figma files, their FL Studio beat and larger images in the style of
+nickclement.com. Done in commits after ac0d6db; tests T-28..T-32. The football photos are unlicensed press photos
+kept by the student's decision (LICENSES.md).

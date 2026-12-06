@@ -34,7 +34,7 @@ Taken from the live site with headless Google Chrome via the DevTools Protocol
 
 ## Checks on hosted site
 
-Tests T-19..T-27 in [tests.csv](tests.csv), all on 2026-12-06 in the built-in Chromium browser:
+Tests T-19..T-27 and T-32 (final upload) in [tests.csv](tests.csv), all on 2026-12-06 in the built-in Chromium browser:
 
 - HTTPS with a valid certificate; every request is `https://`; no mixed content.
 - Language switch kk/ru/en changes all text, `<title>`, `<html lang>` and `?lang=` (T-19).

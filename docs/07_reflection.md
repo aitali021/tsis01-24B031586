@@ -10,7 +10,7 @@ In the second iteration I asked for a completely different visual style, inspire
 
 ## What I verified
 
-- Every acceptance criterion has at least one executed test (27 tests in tests.csv, 9 of them on the deployed site), run in a real browser with JavaScript: `<html lang>`, title and headings in kk, ru and en; no horizontal scroll at 320, 375, 768, 1280 and 1920 px; menu and focus behaviour; form errors in the current language; remembered language; blocked storage.
+- Every acceptance criterion has at least one executed test (32 tests in tests.csv, 10 of them on the deployed site), run in a real browser with JavaScript: `<html lang>`, title and headings in kk, ru and en; no horizontal scroll at 320, 375, 768, 1280 and 1920 px; menu and focus behaviour; form errors in the current language; remembered language; blocked storage.
 - An automated script checks the checker markers, translation completeness, missing files, insecure URLs, placeholders and secrets. It caught the placeholder e-mail, which is exactly what it was built for.
 - Colour contrast was calculated, not guessed, for both themes.
 - I checked each review finding against the code. I rejected two: the reviewer thought my KBTU start year was wrong and that TypeScript was invented, but my student ID and the GitHub API prove both.

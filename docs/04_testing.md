@@ -1,6 +1,6 @@
 # Testing, security and quality
 
-All executed tests with actual results are in [tests.csv](tests.csv) (T-01..T-18 local, T-19..T-27 on the deployed site, summarised in 06_deployment.md).
+All executed tests with actual results are in [tests.csv](tests.csv) (T-01..T-18 local, T-19..T-27 and T-32 on the deployed site, T-28..T-31 local checks of the changes after launch, summarised in 06_deployment.md).
 The test plan was drafted with an AI agent ([exchange-03](../ai/exchange-03.md)) and executed by me in the browser.
 
 ## Requirements traceability

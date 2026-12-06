@@ -12,7 +12,7 @@ await send("Network.enable"); await send("Network.setCacheDisabled",{cacheDisabl
 for(const lang of ["kk","ru","en"]){
  await send("Page.navigate",{url:`https://aitali24b031586.free.nf/?lang=${lang}`});
  for(let i=0;i<40;i++){await sleep(500);if(await ev("!!document.querySelector('[data-section=privacy]')"))break}
- await sleep(800);
- console.log(lang, await ev("JSON.stringify({lang:document.documentElement.lang,privacy:document.querySelector('[data-section=privacy] [data-i18n=\"privacy.text\"]')?.textContent.slice(0,140),gh:[...document.querySelectorAll('a[href*=github]')].map(a=>a.href)})"));
+ await ev("[...document.images].forEach(i=>i.loading=\"eager\")"); await sleep(2500);
+ console.log(lang, await ev("JSON.stringify({lang:document.documentElement.lang,sw:document.documentElement.scrollWidth,imgs:[...document.images].map(i=>i.src.split(\"/\").pop()+\":\"+i.complete+\":\"+i.naturalWidth),music:document.querySelector(\"[data-i18n=\\\"act.music\\\"]\")?.textContent.slice(0,60),privacy:document.querySelector('[data-section=privacy] [data-i18n=\"privacy.text\"]')?.textContent.slice(0,140),gh:[...document.querySelectorAll('a[href*=github]')].map(a=>a.href)})"));
 }
 ws.close(); c.kill();

@@ -43,7 +43,7 @@ slide("Development history", ["Planning: AI read the assignment and asked me 12 
       "Iteration 1: first AI-generated version (light sidebar layout), invented claims removed",
       "Agentic review → 7 fixes accepted/corrected, 2 rejected with evidence",
       "Iteration 2: redesign to a dark top-navigation layout, theme toggle",
-      "Testing (27 tests, 9 on the live site), deployment on InfinityFree over HTTPS, tag v1.0"], label="History")
+      "Testing (32 tests, 10 on the live site), deployment on InfinityFree over HTTPS, tag v1.0"], label="History")
 slide("Key features", ["Kazakh, Russian and English – every text, title and <html lang>",
       "Language remembered (localStorage) and shareable via ?lang=",
       "Eight sections: intro, education, subjects, activities, projects, plans, contact, privacy",
@@ -65,7 +65,7 @@ slide("Challenges", ["AI invented facts about me (\"every day\", \"internships\"
 slide("Report summary", ["T1: 10 FR, 7 NFR, 9 user stories, 10 acceptance criteria, 2 iterations",
       "T2: content inventory, public/private/omitted, risk assessment",
       "T3: 4 diagrams in Mermaid/PlantUML, wireframes, 5 design decisions",
-      "T6: traceability AC → test, 27 executed tests, 9 defects with fixes; no test by another person yet",
+      "T6: traceability AC → test, 32 executed tests, 9 defects with fixes; no test by another person yet",
       "T7: 6 AI exchanges (planning → review), review table R-01..R-09",
       "T8: HTTPS launch on InfinityFree, reflection, known limitations"], label="Summary")
 out = ROOT / "submission/05_presentation.pptx"

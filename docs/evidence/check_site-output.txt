@@ -1,0 +1,28 @@
+PASS  meta charset utf-8
+PASS  viewport meta
+PASS  meaningful <title>
+PASS  button data-testid=lang-kk
+PASS  button data-testid=lang-ru
+PASS  button data-testid=lang-en
+PASS  menu button data-testid=menu
+PASS  data-section=intro
+PASS  data-section=education
+PASS  data-section=subjects
+PASS  data-section=activities
+PASS  data-section=projects
+PASS  data-section=plans
+PASS  data-section=contact
+PASS  data-section=privacy
+PASS  every <img> has alt  — 0 images
+PASS  no insecure http:// assets or links
+PASS  all local files referenced by index.html exist  — 4 files
+PASS  kk has every key of en
+PASS  kk has no untranslated (identical to en) strings
+PASS  ru has every key of en
+PASS  ru has no untranslated (identical to en) strings
+PASS  every data-i18n key is defined
+FAIL  no placeholder text left
+PASS  no secrets (password/token/api key) in src
+PASS  total page weight < 150 KB  — 48.0 KB
+
+1 check(s) failed

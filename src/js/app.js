@@ -172,6 +172,7 @@
     }, { threshold: 0.08 });
     document.querySelectorAll("[data-section]").forEach(function (s) {
       spy.observe(s);
+      if (s.id === "intro") return; /* first screen is never hidden */
       s.classList.add("reveal");
       reveal.observe(s);
     });

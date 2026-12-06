@@ -174,11 +174,12 @@ main.notfound { max-width: 720px; padding: 8rem var(--pad); }
 .actions a { text-decoration: none; padding: .7rem 1.1rem; border-radius: 999px; background: var(--chip); }
 
 /* ===== Reveal animation (only when JS runs) ===== */
-.js .reveal { opacity: 0; transform: translateY(18px); transition: opacity .8s ease, transform .8s cubic-bezier(.2,.7,.2,1); }
-.js .reveal.is-in { opacity: 1; transform: none; }
+/* slide only, never invisible: screenshots, print and slow observers always see the content */
+.js .reveal { transform: translateY(18px); transition: transform .8s cubic-bezier(.2,.7,.2,1); }
+.js .reveal.is-in { transform: none; }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
-  .js .reveal { opacity: 1; transform: none; transition: none; }
+  .js .reveal { transform: none; transition: none; }
   .work__visual, .btn, .card { transition: none; }
 }
 

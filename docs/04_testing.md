@@ -13,14 +13,14 @@ The test plan was drafted with an AI agent ([exchange-03](../ai/exchange-03.md))
 | AC-04 | FR-03 / US-04 Education | T-04 | PASS |
 | AC-05 | FR-04, FR-06 / US-05 Subjects, projects | T-05 | PASS |
 | AC-06 | FR-08 / US-06 Form errors | T-06 | PASS |
-| AC-07 | FR-08 / US-06 Form send | T-07 | see tests.csv (D-01) |
+| AC-07 | FR-08 / US-06 Form send | T-07 (FAIL), retest T-17 | PASS after fix D-01 |
 | AC-08 | NFR-01, NFR-02 / US-07 Mobile | T-08, T-11 | PASS |
 | AC-09 | FR-10 / US-08 Remember language | T-09 | PASS |
 | AC-10 | FR-09 / US-09 Privacy | T-10 | PASS |
 | – | NFR-03 Accessibility | T-12, T-13 | PASS |
 | – | Browser compatibility | T-14 | PASS (Chromium only) |
 | – | Error handling | T-15 | PASS |
-| – | NFR-05/06/07 automated checks | T-16 | see tests.csv |
+| – | NFR-05/06/07 automated checks | T-16 (FAIL), retest T-18 | PASS after fix D-01 |
 
 ## Automated checks
 

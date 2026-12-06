@@ -1,7 +1,7 @@
 (function () {
   "use strict";
 
-  var CONTACT_EMAIL = "CONTACT_EMAIL_HERE";
+  var CONTACT_EMAIL = "abdurazzakovaitali@gmail.com";
   var LANGS = ["kk", "ru", "en"];
   var STORE_KEY = "lang";
   var current = "en";

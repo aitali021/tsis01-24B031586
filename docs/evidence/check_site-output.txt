@@ -21,8 +21,8 @@ PASS  kk has no untranslated (identical to en) strings
 PASS  ru has every key of en
 PASS  ru has no untranslated (identical to en) strings
 PASS  every data-i18n key is defined
-FAIL  no placeholder text left
+PASS  no placeholder text left
 PASS  no secrets (password/token/api key) in src
-PASS  total page weight < 150 KB  — 48.0 KB
+PASS  total page weight < 150 KB  — 48.1 KB
 
-1 check(s) failed
+All checks passed

@@ -51,3 +51,32 @@
 | footer                      |
 +-----------------------------+
 ```
+
+## Iteration 2 redesign (dark, top navigation)
+
+```
+Desktop
++---------------------------------------------------------------------+
+| A* Aitali Abdurazzakov   Education Subjects ... Privacy [KZ|RU|EN] ◐ |
++---------------------------------------------------------------------+
+|  Aitali Abdurazzakov  | Learning to build software that makes sense |
+|  (label column)       | lead text, short intro, [skill chips]       |
+|-----------------------+---------------------------------------------|
+|  Education            | 2024 — now   KBTU, SITE, 3rd year           |
+|  Subjects             | [grid of 6 subject cells]                   |
+|  Hobbies              | Football | Music | Design | Achievements     |
+|  Projects             | [ big rounded visual panel ]  ↗ web-dev     |
+|  Plans / Contact /    | text, form, privacy statement               |
+|  Privacy              |                                             |
++---------------------------------------------------------------------+
+
+Mobile 375 px
++-------------------------------+
+| A*        [KZ|RU|EN]  ◐   ☰   |
++-------------------------------+
+| label                         |
+| big heading, text, chips      |
+| label                         |
+| content (one column)          |
++-------------------------------+
+```

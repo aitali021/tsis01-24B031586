@@ -29,14 +29,15 @@ src/
   favicon.svg
 ```
 
-`index.html` contains a `<header>` (sidebar on desktop / top bar on mobile) with `<nav>`,
-and `<main>` with eight `<section data-section="…">` blocks: intro, education, subjects,
+`index.html` contains a sticky top `<header>` (logo mark, `<nav>`, language switch, theme toggle,
+mobile menu button) and `<main>` with eight `<section data-section="…">` blocks laid out as rows:
+a small label column on the left and the content on the right: intro, education, subjects,
 activities, projects, plans, contact, privacy; then a `<footer>`.
 
 ## Navigation
 
 - One navigation list with anchor links to the eight sections; active section highlighted while scrolling.
-- Desktop: sticky left sidebar. Mobile (< 900 px): sticky top bar with a menu button
+- Desktop (> 1140 px): links in the sticky top bar. Smaller screens: a menu button
   (`data-testid="menu"`, `aria-expanded`) that opens the list; choosing a link closes it.
 - Language buttons stay visible in the top bar on mobile, so switching never needs the menu.
 - Skip link "Skip to content" as the first focusable element.
@@ -55,7 +56,7 @@ See the sequence diagram [diagrams/sequence-language.mmd](diagrams/sequence-lang
 
 ## Storage
 
-- Only `localStorage["lang"]` (two letters). No cookies, no analytics, no database.
+- Only `localStorage["lang"]` (two letters) and `localStorage["theme"]` (`dark` / `light`). No cookies, no analytics, no database.
 - The contact form does not store anything: after validation it builds a `mailto:` link and the visitor's
   own mail program sends the message.
 - Source of truth: the GitHub repository (backup); deployment copy: InfinityFree `htdocs`.
@@ -67,10 +68,11 @@ See the sequence diagram [diagrams/sequence-language.mmd](diagrams/sequence-lang
 | D-1 | One page + client-side JS dictionary for three languages | Three separate HTML files per language; PHP includes | + one structure, no duplicated markup, instant switch, easy consistency check. − Without JavaScript only English is visible; search engines index mainly one language. Acceptable for a personal portfolio. |
 | D-2 | Contact form uses `mailto:` after client validation | PHP `mail()` (blocked on InfinityFree free plan); third-party form service (Formspree) | + no server code, no secrets, no third-party data processor. − Requires a mail app on the visitor's device; the e-mail address becomes visible when the mail app opens. |
 | D-3 | No CSS framework and no web fonts, plain CSS with custom properties | Tailwind / Bootstrap from CDN | + tiny page, no external requests, no licence or CDN risk, fully original look. − More hand-written CSS to maintain. |
+| D-5 | Dark theme by default with a light-theme toggle; visual style inspired by the minimal dark portfolio nickclement.com (layout idea only, no code, text or images copied) | Light-only editorial layout with sidebar (iteration 1) | + modern, calm look that the student asked for; project panels give visual weight without photos. − Two colour sets must both meet contrast; extra JS for the toggle. |
 | D-4 | No profile photo, CSS monogram instead | Personal photo | + privacy, no image weight. − Less personal. Can be added later. |
 
 ## Reused components
 
-No third-party code, frameworks, fonts or images are reused. Icons are simple inline SVGs
+No third-party code, frameworks, fonts or images are reused. The visual direction (dark background, label/content rows, large rounded project panels) was inspired by https://nickclement.com, chosen by the student; nothing was copied from it. Icons are simple inline SVGs
 drawn for this site. The course template (folder structure) was provided by the teacher.
 See [../LICENSES.md](../LICENSES.md).

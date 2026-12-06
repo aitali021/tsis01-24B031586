@@ -67,7 +67,24 @@
     document.addEventListener("keydown", function (e) {
       if (e.key === "Escape" && btn.getAttribute("aria-expanded") === "true") { close(); btn.focus(); }
     });
-    window.addEventListener("resize", function () { if (window.innerWidth > 900) close(); });
+    window.addEventListener("resize", function () { if (window.innerWidth > 1140) close(); });
+  }
+
+  /* ---------- colour theme (dark by default) ---------- */
+  function initTheme() {
+    var btn = document.getElementById("theme-btn");
+    var root = document.documentElement;
+    var saved = null;
+    try { saved = localStorage.getItem("theme"); } catch (e) { /* ignore */ }
+    if (saved === "light") root.setAttribute("data-theme", "light");
+    if (!btn) return;
+    btn.setAttribute("aria-pressed", String(saved === "light"));
+    btn.addEventListener("click", function () {
+      var light = root.getAttribute("data-theme") !== "light";
+      if (light) root.setAttribute("data-theme", "light"); else root.removeAttribute("data-theme");
+      btn.setAttribute("aria-pressed", String(light));
+      try { localStorage.setItem("theme", light ? "light" : "dark"); } catch (e) { /* ignore */ }
+    });
   }
 
   /* ---------- contact form ---------- */
@@ -168,6 +185,7 @@
     document.querySelectorAll("[data-lang]").forEach(function (btn) {
       btn.addEventListener("click", function () { setLang(btn.getAttribute("data-lang"), true); });
     });
+    initTheme();
     initMenu();
     initForm();
     setLang(initialLang(), false);

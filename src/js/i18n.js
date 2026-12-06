@@ -1,6 +1,9 @@
 /* All site texts. Every key must exist in kk, ru and en (checked by tests). */
 window.TEXTS = {
   kk: {
+    "intro.h": "Мағынасы бар бағдарламалар жасауды үйреніп жүрмін",
+    theme: "Түс тақырыбын ауыстыру",
+    skills: "Дағдылар",
     "meta.title": "Айтали Абдураззаков — ҚБТУ студенті, бағдарламалық инженерия",
     "meta.description": "Айтали Абдураззаковтың жеке сайты: ҚБТУ Ақпараттық технологиялар және инженерия мектебінің 3-курс студенті.",
     skip: "Мазмұнға өту",
@@ -17,11 +20,8 @@ window.TEXTS = {
     "nav.plans": "Жоспарлар",
     "nav.contact": "Байланыс",
     "nav.privacy": "Құпиялық",
-    "intro.eyebrow": "Сәлем, мен —",
     "intro.lead": "Қазақстан-Британ техникалық университетінің, Ақпараттық технологиялар және инженерия мектебінің 3-курс студентімін.",
     "intro.text": "Бағдарламалағанды, веб-жобалар жасағанды және Figma-да таза интерфейстер жобалағанды ұнатамын. Бұл сайтта оқуым, қызығушылықтарым және жоспарларым туралы қысқаша айтамын.",
-    "intro.cta1": "Жобаларды көру",
-    "intro.cta2": "Байланысу",
     "edu.kbtu.date": "2024 — қазір",
     "edu.kbtu.title": "Қазақстан-Британ техникалық университеті (ҚБТУ)",
     "edu.kbtu.text": "Ақпараттық технологиялар және инженерия мектебі (SITE), 3-курс.",
@@ -70,6 +70,9 @@ window.TEXTS = {
     "foot.ai": "AI көмегімен жасалып, өзім тексердім."
   },
   ru: {
+    "intro.h": "Учусь создавать понятные и полезные программы",
+    theme: "Сменить цветовую тему",
+    skills: "Навыки",
     "meta.title": "Айтали Абдураззаков — студент КБТУ, программная инженерия",
     "meta.description": "Личный сайт Айтали Абдураззакова, студента 3 курса Школы информационных технологий и инженерии КБТУ.",
     skip: "Перейти к содержанию",
@@ -86,11 +89,8 @@ window.TEXTS = {
     "nav.plans": "Планы",
     "nav.contact": "Контакты",
     "nav.privacy": "Конфиденциальность",
-    "intro.eyebrow": "Привет, я —",
     "intro.lead": "Студент 3 курса Казахстанско-Британского технического университета, Школа информационных технологий и инженерии.",
     "intro.text": "Мне нравится программировать, создавать веб-проекты и проектировать аккуратные интерфейсы в Figma. На этом сайте я коротко рассказываю о своей учёбе, интересах и планах.",
-    "intro.cta1": "Смотреть проекты",
-    "intro.cta2": "Связаться",
     "edu.kbtu.date": "2024 — сейчас",
     "edu.kbtu.title": "Казахстанско-Британский технический университет (КБТУ)",
     "edu.kbtu.text": "Школа информационных технологий и инженерии (SITE), 3 курс.",
@@ -139,6 +139,9 @@ window.TEXTS = {
     "foot.ai": "Сделано с помощью ИИ и проверено мной."
   },
   en: {
+    "intro.h": "Learning to build software that makes sense",
+    theme: "Switch colour theme",
+    skills: "Skills",
     "meta.title": "Aitali Abdurazzakov — KBTU student, software engineering",
     "meta.description": "Personal website of Aitali Abdurazzakov, third-year student at KBTU School of Information Technology and Engineering.",
     skip: "Skip to content",
@@ -155,11 +158,8 @@ window.TEXTS = {
     "nav.plans": "Plans",
     "nav.contact": "Contact",
     "nav.privacy": "Privacy",
-    "intro.eyebrow": "Hello, I'm",
     "intro.lead": "Third-year student at Kazakh-British Technical University, School of Information Technology and Engineering.",
     "intro.text": "I like programming, building things for the web and designing clean interfaces in Figma. This site is a short story of my studies, interests and plans.",
-    "intro.cta1": "See projects",
-    "intro.cta2": "Get in touch",
     "edu.kbtu.date": "2024 — now",
     "edu.kbtu.title": "Kazakh-British Technical University (KBTU)",
     "edu.kbtu.text": "School of Information Technology and Engineering (SITE), 3rd year.",

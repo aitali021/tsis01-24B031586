@@ -12,7 +12,7 @@
   }
 
   function setLang(lang, save) {
-    if (LANGS.indexOf(lang) === -1) lang = "kk";
+    if (LANGS.indexOf(lang) === -1) lang = "en";
     current = lang;
     document.documentElement.lang = lang;
 
@@ -49,7 +49,7 @@
     } catch (e) { /* ignore */ }
     var nav = (navigator.language || "").slice(0, 2).toLowerCase();
     if (nav === "kk" || nav === "ru" || nav === "en") return nav;
-    return "kk";
+    return "en";
   }
 
   /* ---------- mobile menu ---------- */
@@ -64,7 +64,10 @@
       nav.classList.toggle("is-open", open);
     });
     nav.addEventListener("click", function (e) { if (e.target.closest("a")) close(); });
-    document.addEventListener("keydown", function (e) { if (e.key === "Escape") close(); });
+    document.addEventListener("keydown", function (e) {
+      if (e.key === "Escape" && btn.getAttribute("aria-expanded") === "true") { close(); btn.focus(); }
+    });
+    window.addEventListener("resize", function () { if (window.innerWidth > 900) close(); });
   }
 
   /* ---------- contact form ---------- */
@@ -129,7 +132,6 @@
       window.location.href = "mailto:" + CONTACT_EMAIL +
         "?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);
       setStatus("form.ok", true);
-      form.reset();
     });
   }
 
@@ -158,7 +160,11 @@
     });
   }
 
+  document.documentElement.classList.add("js");
+
   document.addEventListener("DOMContentLoaded", function () {
+    var ml = document.getElementById("mail-link");
+    if (ml) { ml.href = "mailto:" + CONTACT_EMAIL; ml.textContent = CONTACT_EMAIL; }
     document.querySelectorAll("[data-lang]").forEach(function (btn) {
       btn.addEventListener("click", function () { setLang(btn.getAttribute("data-lang"), true); });
     });

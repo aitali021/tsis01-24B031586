@@ -9,6 +9,7 @@
 | Fonts | System font stack (no files downloaded or bundled) | OS vendors | Installed on visitor's device |
 | Figma screenshot `src/img/figma-works.webp` | Cropped screenshot of my own Figma files | Aitali Abdurazzakov | Own work |
 | Football photos `src/img/barca.webp`, `src/img/city.webp` | Press photos of the 2015 and 2023 Champions League trophy ceremonies, resized and cropped | Unknown photographers / agencies | **Not licensed** – kept by the student's decision for a personal non-commercial page; will be removed on request |
+| FL Studio screenshot `src/img/fl-studio.webp` | Screenshot of my own beat project (macOS menu bar cut off) | Aitali Abdurazzakov | Own work (FL Studio interface © Image-Line) |
 | Apple Music year | Shown as text only; the screenshot and album covers are not published | – | – |
 | Folder structure and file templates | Course template `tsis01-template` | Course teacher (KBTU Software Engineering) | Provided for the assignment |
 | Visual inspiration | https://nickclement.com (dark layout with label/content rows) | Nick Clement | Inspiration only – no code, text, images or fonts copied |

@@ -23,6 +23,7 @@ Media and external items:
 | --- | --- | --- | --- |
 | Monogram "AA" logo | Plain CSS text, made for this site | Student | Own work |
 | Icons (GitHub, mail, arrow) | Inline SVG paths drawn for this site | Student | Own work |
+| FL Studio screenshot (`img/fl-studio.webp`) | Screenshot of the student's own beat project; the macOS menu bar (battery, date) was cut off | Student | Own work |
 | Figma screenshot (`img/figma-works.webp`) | Cropped screenshot of the student's own Figma files; files with photos of people and the account sidebar were cut out | Student | Own work |
 | Football photos (`img/barca.webp`, `img/city.webp`) | Press photos of the Champions League trophy ceremonies (FC Barcelona 2015, Manchester City 2023), sent by the student. Copyright belongs to the photographers/agencies; no licence was obtained. The AI pointed this out; the student decided to keep them. They show professional players at a public event, not private people. Will be removed on request. The Apple Music screenshot (album covers) is not published, only its text | Unknown photographers / agencies | Not licensed – used by the student's decision |
 | Certificates | None published | – | – |
@@ -38,6 +39,7 @@ Media and external items:
 | Completed subjects | Public | Required content, no grades |
 | Hobbies | Public | Chosen by the student |
 | Football history: FC Barcelona fan until 2020, then Manchester City; now no strong club, watches top matches | Public | Chosen by the student (added after launch) |
+| Makes beats in FL Studio | Public | Chosen by the student (added after launch) |
 | Apple Music 2026 summary: minutes, top artists, songs, albums | Public | Chosen by the student; shown as text, not as the screenshot |
 | GitHub username | Public | Professional link |
 | E-mail address | Public only through the contact form / mailto | Needed for contact; no phone given |

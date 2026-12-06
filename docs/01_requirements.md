@@ -107,5 +107,6 @@ a language switcher, responsive layout and deployment on InfinityFree over HTTPS
 | 12 | Football history with two club photos and Apple Music year in Hobbies (student request after launch) | low | after launch | done; photos are unlicensed press photos kept by the student's decision (see LICENSES.md), music as text |
 | 13 | Screenshot of own Figma files in Hobbies → Design (student request after launch) | low | after launch | done; cropped to files without people, 16 KB WebP |
 
+| 14 | FL Studio screenshot and large-image layout for Hobbies, inspired by nickclement.com (student request after launch) | low | after launch | done; photos from the internet not added (licences, time) |
 Iteration 1 = items 1–5 (first AI-generated version, reviewed at the prototype checkpoint).
 Iteration 2 = items 6–10 (after testing and agentic review).

@@ -5,7 +5,7 @@
 | Platform | Use | URL |
 | --- | --- | --- |
 | InfinityFree (free plan, free subdomain) | Website hosting | https://aitali24b031586.free.nf |
-| GitHub | Public source repository and release tag | https://github.com/Aitali021/tsis01-24B031586 |
+| GitHub | Public source repository and release tag | https://github.com/aitali021/tsis01-24B031586 |
 
 No host, domain or subscription was bought.
 

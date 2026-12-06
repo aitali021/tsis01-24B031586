@@ -8,7 +8,7 @@ Software Engineering, TSIS #01, group Tue, 16 - 19.
 ## Links
 
 - Website (HTTPS): see `submission.json` → `site_url`
-- Repository: https://github.com/Aitali021/tsis01-24B031586
+- Repository: https://github.com/aitali021/tsis01-24B031586
 - Release tag: `v1.0`
 - Vibe-coding platform: Claude (Claude Code in the Claude desktop app)
 

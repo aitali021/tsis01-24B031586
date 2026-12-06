@@ -229,3 +229,5 @@ main.notfound { max-width: 720px; padding: 8rem var(--pad); }
 .shot { margin: 1rem 0 0; }
 .shot img { display: block; width: 100%; height: auto; border-radius: 14px; border: 1px solid var(--line); }
 .list .shot figcaption { margin-top: .5rem; font-size: .8rem; color: var(--muted); }
+.list .clubs .club img { display: block; width: calc(100% + 2.2rem); max-width: none; height: auto; aspect-ratio: 16 / 10; object-fit: cover; margin: -1.6rem -1.1rem 1rem; }
+.list .clubs .club .club__stripe { z-index: 1; }

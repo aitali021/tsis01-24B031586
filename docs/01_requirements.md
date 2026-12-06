@@ -104,7 +104,7 @@ a language switcher, responsive layout and deployment on InfinityFree over HTTPS
 | 9 | Security headers in `.htaccess`, custom 404 page | medium | 2 | done |
 | 10 | Subtle reveal animations | low | 2 | done |
 | 11 | Profile photo | low | later | not done (student decided not to publish a photo for now) |
-| 12 | Football clubs and Apple Music year in Hobbies (student request after launch) | low | after launch | done as text + CSS cards; the offered photos were not used (copyright, other people) |
+| 12 | Football history with two club photos and Apple Music year in Hobbies (student request after launch) | low | after launch | done; photos are unlicensed press photos kept by the student's decision (see LICENSES.md), music as text |
 | 13 | Screenshot of own Figma files in Hobbies → Design (student request after launch) | low | after launch | done; cropped to files without people, 16 KB WebP |
 
 Iteration 1 = items 1–5 (first AI-generated version, reviewed at the prototype checkpoint).
